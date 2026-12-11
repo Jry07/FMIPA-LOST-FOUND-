@@ -1,1 +1,0 @@
-rahama tes.php
